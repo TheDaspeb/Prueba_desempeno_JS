@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+}
+
+.login1 {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+
+.form-Login {
+    margin: 0 auto;
+    text-align: center;
+
+}
+
+main {
+    text-align: center;
+}
+

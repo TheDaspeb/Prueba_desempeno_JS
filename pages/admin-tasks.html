@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Manage Tasks | Admin</title>
+  <link rel="stylesheet" href="../CSS/style-adminTasks.css">
+</head>
+<body>
+
+  <header class="admin-header">
+    <h1>Manage Tasks</h1>
+    <a href="./admin-dashboard.html">Back to Dashboard</a>
+  </header>
+
+  <main>
+    <table class="tasks-table">
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Description</th>
+          <th>User ID</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="tasksTable">
+        <!-- Tareas aquí -->
+      </tbody>
+    </table>
+  </main>
+
+  <!-- JS -->
+  <script src="../JS/API.js"></script>
+  <script src="../JS/session.js"></script>
+  <script src="../JS/guards.js"></script>
+  <script src="../JS/admin.tasks.js"></script>
+
+</body>
+</html>

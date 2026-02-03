@@ -1,0 +1,26 @@
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #222;
+    color: #fff;
+}
+
+.metrics {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1;
+    text-align: center;
+}
+
+.card p {
+    font-size: 2rem;
+    font-weight: bold;
+}
